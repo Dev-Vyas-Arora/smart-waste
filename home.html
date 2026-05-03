@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Waste Collection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="home-bg">
+    <div class="overlay">
+        <div class="navbar">Smart Waste Management</div>
+        <div class="center-box">
+            <h2>Welcome!</h2>
+            <a href="{{ url_for('consumer') }}" class="nav-button">Consumer Panel</a>
+            <a href="{{ url_for('collector') }}" class="nav-button">Collector Panel</a>
+        </div>
+    </div>
+</body>
+</html>

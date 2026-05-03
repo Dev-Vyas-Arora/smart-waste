@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Collector Panel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="home-bg">
+    <div class="navbar">Smart Waste Management</div>
+
+    <div class="overlay">
+        <div class="center-box">
+            <h2>Welcome to the Collector Control Panel</h2>
+
+            <div class="button-group">
+                <button class="nav-button" onclick="runRoute()">Generate Collection Route</button>
+                <button class="nav-button" id="openMapsBtn" style="display:none;">Open Route in Google Maps</button>
+                <button class="nav-button" onclick="resetAll()">Reset All Houses</button>
+                <a href="/" class="nav-button">Back to Home</a>
+            </div>
+
+            <div id="routeOutput" class="output-box"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

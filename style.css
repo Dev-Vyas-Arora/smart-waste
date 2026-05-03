@@ -1,0 +1,194 @@
+/* GOOGLE FONTS*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600&display=swap');
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* MAIN BACKGROUND: light earthy tone */
+.home-bg {
+  background: linear-gradient(to bottom, #EDF4D1 0%, #B1C9A3 50%, #8A784E 100%);
+  min-height: 100vh;
+}
+
+/* DARK OVERLAY AT BOTTOM FOR CURVE */
+.overlay {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+
+/* NAVBAR */
+.navbar {
+  position: absolute;
+  top: 30px;
+  left: 50px;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: #3E3D1E;
+}
+
+.navbar h1 {
+  margin: 0;
+}
+
+/* CENTER BOX */
+.center-box {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  padding: 60px 40px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+.center-box h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: #3E3D1E;
+  margin-bottom: 20px;
+}
+
+.center-box p {
+  margin-bottom: 30px;
+  color: #444;
+}
+
+/* BUTTON GROUP */
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* NAV BUTTONS */
+.nav-button {
+  background: #8A784E;
+  color: #fff;
+  text-decoration: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.nav-button:hover {
+  background: #A49366;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+/* SELECT DROPDOWN */
+select {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+/* STATUS MESSAGE */
+#statusMessage {
+  margin-top: 20px;
+  font-size: 1rem;
+  color: #3E3D1E;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar {
+    font-size: 1.4rem;
+    left: 20px;
+  }
+
+  .center-box h2 {
+    font-size: 2rem;
+  }
+}
+
+.navbar {
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* BUTTON GROUP STYLE */
+.button-group {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* OUTPUT BOX */
+.output-box {
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #3E3D1E;
+  color:white;
+  align-content: center;
+}
+
+/* DARKER BOX BACKGROUND FOR CENTER PANEL */
+.center-box {
+  background: rgba(30, 30, 20, 0.6);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.center-box h2 {
+  color: #f0eedb;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* SELECT DROPDOWN UPDATE */
+select {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: #3f3b2d;
+  color: #f5f5dc;
+  font-size: 1rem;
+  appearance: none;
+  text-align: center;
+}
+
+/* Button styling fix to look like brownish pills */
+.nav-button {
+  background: #8b7a4e;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 26px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-button:hover {
+  background: #a49366;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Consumer Panel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body style="display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;" class="home-bg">
+    <div class="navbar">Smart Waste Management</div>
+    <div class="center-box">
+        <h2>Welcome to the Consumer<br>Control Panel</h2>
+        <select id="houseSelect">
+            <option disabled selected value="">-- Select your house --</option>
+        </select>
+        <div class="button-group">
+            <button class="nav-button" onclick="markReady()">Mark as Ready</button>
+            <a href="/" class="nav-button">Back to Home</a>
+        </div>
+        <p id="statusMessage"></p>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
